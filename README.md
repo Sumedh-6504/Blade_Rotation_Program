@@ -1,6 +1,16 @@
 # 🚁 Rotating Blade Controller
 
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Repo Size](https://img.shields.io/github/repo-size/Sumedh-6504/Blade_Rotation_Program?style=for-the-badge)
+
 A robust, hardware-interfaced Arduino control system for managing high-current DC motors and rotating blades via a relay module. 
+
+<br>
+<p align="center">
+  <img src="image.png" alt="Rotating Blade Hardware Setup" width="700">
+</p>
+<br>
 
 ## 🎯 Project Objectives
 
